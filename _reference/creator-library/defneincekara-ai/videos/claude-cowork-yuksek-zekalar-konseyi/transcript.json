@@ -1,0 +1,427 @@
+[
+  {
+    "text": "Adi",
+    "start": 0.04,
+    "end": 2
+  },
+  {
+    "text": "Yüksek",
+    "start": 2,
+    "end": 2.07
+  },
+  {
+    "text": "Zekalar",
+    "start": 2.07,
+    "end": 2.14
+  },
+  {
+    "text": "Konseyi",
+    "start": 2.15,
+    "end": 2.24
+  },
+  {
+    "text": "Aristotlas",
+    "start": 2.28,
+    "end": 3.15
+  },
+  {
+    "text": "Sokrat",
+    "start": 3.2,
+    "end": 3.87
+  },
+  {
+    "text": "Suntzu",
+    "start": 3.96,
+    "end": 4.63
+  },
+  {
+    "text": "Eri",
+    "start": 4.68,
+    "end": 4.94
+  },
+  {
+    "text": "Lovelace",
+    "start": 4.94,
+    "end": 5.76
+  },
+  {
+    "text": "Feynman",
+    "start": 5.8,
+    "end": 6.41
+  },
+  {
+    "text": "Laotzu",
+    "start": 6.48,
+    "end": 7.18
+  },
+  {
+    "text": "Marcus",
+    "start": 7.24,
+    "end": 7.66
+  },
+  {
+    "text": "Aurelius",
+    "start": 7.66,
+    "end": 8.22
+  },
+  {
+    "text": "Machiavelli",
+    "start": 8.32,
+    "end": 9.16
+  },
+  {
+    "text": "Musashi",
+    "start": 9.2,
+    "end": 9.96
+  },
+  {
+    "text": "Linus",
+    "start": 10,
+    "end": 10.36
+  },
+  {
+    "text": "Torvalds",
+    "start": 10.36,
+    "end": 10.98
+  },
+  {
+    "text": "Ellen",
+    "start": 11.08,
+    "end": 11.44
+  },
+  {
+    "text": "Watts",
+    "start": 11.44,
+    "end": 11.84
+  },
+  {
+    "text": "11",
+    "start": 11.88,
+    "end": 12.27
+  },
+  {
+    "text": "Zihin",
+    "start": 12.27,
+    "end": 12.64
+  },
+  {
+    "text": "11",
+    "start": 12.68,
+    "end": 13.03
+  },
+  {
+    "text": "Farklı",
+    "start": 13.03,
+    "end": 13.47
+  },
+  {
+    "text": "kör",
+    "start": 13.47,
+    "end": 13.66
+  },
+  {
+    "text": "nokta",
+    "start": 13.75,
+    "end": 14.07
+  },
+  {
+    "text": "Eğitimde",
+    "start": 14.12,
+    "end": 14.48
+  },
+  {
+    "text": "en",
+    "start": 14.48,
+    "end": 14.57
+  },
+  {
+    "text": "çok",
+    "start": 14.57,
+    "end": 14.76
+  },
+  {
+    "text": "aldığım",
+    "start": 14.76,
+    "end": 15.28
+  },
+  {
+    "text": "5",
+    "start": 15.28,
+    "end": 15.5
+  },
+  {
+    "text": "soruyu",
+    "start": 15.5,
+    "end": 15.96
+  },
+  {
+    "text": "konseye",
+    "start": 15.96,
+    "end": 16.34
+  },
+  {
+    "text": "taşıdım",
+    "start": 16.34,
+    "end": 16.92
+  },
+  {
+    "text": "1.",
+    "start": 16.96,
+    "end": 17.46
+  },
+  {
+    "text": "Yapay",
+    "start": 17.46,
+    "end": 17.76
+  },
+  {
+    "text": "zeka",
+    "start": 17.76,
+    "end": 17.94
+  },
+  {
+    "text": "apta",
+    "start": 18.03,
+    "end": 18.24
+  },
+  {
+    "text": "allaştırır",
+    "start": 18.24,
+    "end": 19.02
+  },
+  {
+    "text": "mı?",
+    "start": 19.02,
+    "end": 19.24
+  },
+  {
+    "text": "2.",
+    "start": 19.28,
+    "end": 19.8
+  },
+  {
+    "text": "Süt",
+    "start": 19.8,
+    "end": 20.04
+  },
+  {
+    "text": "üketimi",
+    "start": 20.04,
+    "end": 20.56
+  },
+  {
+    "text": "3.",
+    "start": 20.6,
+    "end": 21.07
+  },
+  {
+    "text": "Halüsinasyon",
+    "start": 21.07,
+    "end": 21.76
+  },
+  {
+    "text": "4",
+    "start": 21.76,
+    "end": 22.24
+  },
+  {
+    "text": "Sürdürülebilirlik",
+    "start": 22.28,
+    "end": 23.4
+  },
+  {
+    "text": "5.",
+    "start": 23.44,
+    "end": 24.04
+  },
+  {
+    "text": "Yapay",
+    "start": 24.04,
+    "end": 24.31
+  },
+  {
+    "text": "zeka",
+    "start": 24.31,
+    "end": 24.53
+  },
+  {
+    "text": "işime",
+    "start": 24.53,
+    "end": 24.83
+  },
+  {
+    "text": "elimden",
+    "start": 24.92,
+    "end": 25.2
+  },
+  {
+    "text": "alır",
+    "start": 25.26,
+    "end": 25.51
+  },
+  {
+    "text": "mı?",
+    "start": 25.51,
+    "end": 25.86
+  },
+  {
+    "text": "Tahmin",
+    "start": 25.96,
+    "end": 26.32
+  },
+  {
+    "text": "edilne",
+    "start": 26.32,
+    "end": 26.71
+  },
+  {
+    "text": "cevap",
+    "start": 26.71,
+    "end": 27.04
+  },
+  {
+    "text": "verdiler",
+    "start": 27.04,
+    "end": 27.6
+  },
+  {
+    "text": "Konsey'in",
+    "start": 27.64,
+    "end": 28.1
+  },
+  {
+    "text": "gücü",
+    "start": 28.1,
+    "end": 28.46
+  },
+  {
+    "text": "sadece",
+    "start": 28.46,
+    "end": 28.82
+  },
+  {
+    "text": "cevap",
+    "start": 28.82,
+    "end": 29.04
+  },
+  {
+    "text": "değil",
+    "start": 29.11,
+    "end": 29.52
+  },
+  {
+    "text": "Chapraz",
+    "start": 29.56,
+    "end": 30.15
+  },
+  {
+    "text": "baskı",
+    "start": 30.15,
+    "end": 30.72
+  },
+  {
+    "text": "Sokrat",
+    "start": 30.76,
+    "end": 31.52
+  },
+  {
+    "text": "Feynman'a",
+    "start": 31.56,
+    "end": 32.01
+  },
+  {
+    "text": "karşı",
+    "start": 32.01,
+    "end": 32.41
+  },
+  {
+    "text": "çıkar",
+    "start": 32.45,
+    "end": 32.88
+  },
+  {
+    "text": "Laotzu",
+    "start": 32.92,
+    "end": 33.76
+  },
+  {
+    "text": "Linusa",
+    "start": 33.8,
+    "end": 34.56
+  },
+  {
+    "text": "Senin",
+    "start": 34.6,
+    "end": 34.84
+  },
+  {
+    "text": "için",
+    "start": 34.84,
+    "end": 35.12
+  },
+  {
+    "text": "düşünmüyor",
+    "start": 35.12,
+    "end": 35.92
+  },
+  {
+    "text": "Senin",
+    "start": 35.96,
+    "end": 36.24
+  },
+  {
+    "text": "için",
+    "start": 36.24,
+    "end": 36.56
+  },
+  {
+    "text": "sorguluyor",
+    "start": 36.56,
+    "end": 37.2
+  },
+  {
+    "text": "Skill",
+    "start": 37.24,
+    "end": 37.84
+  },
+  {
+    "text": "Yazın",
+    "start": 37.88,
+    "end": 38.16
+  },
+  {
+    "text": "linki",
+    "start": 38.16,
+    "end": 38.42
+  },
+  {
+    "text": "yollayayım",
+    "start": 38.42,
+    "end": 39.04
+  },
+  {
+    "text": "Sen",
+    "start": 39.08,
+    "end": 39.22
+  },
+  {
+    "text": "hangi",
+    "start": 39.23,
+    "end": 39.54
+  },
+  {
+    "text": "soruyu",
+    "start": 39.54,
+    "end": 39.92
+  },
+  {
+    "text": "konseye",
+    "start": 39.92,
+    "end": 40.35
+  },
+  {
+    "text": "götürürdün?",
+    "start": 40.35,
+    "end": 41.28
+  }
+]

@@ -1,0 +1,1122 @@
+[
+  {
+    "text": "Claude",
+    "start": 0.02,
+    "end": 0.52
+  },
+  {
+    "text": "Günceland",
+    "start": 0.52,
+    "end": 1.4
+  },
+  {
+    "text": "has",
+    "start": 1.4,
+    "end": 1.62
+  },
+  {
+    "text": "a",
+    "start": 1.62,
+    "end": 1.69
+  },
+  {
+    "text": "lot",
+    "start": 1.69,
+    "end": 1.91
+  },
+  {
+    "text": "of",
+    "start": 1.91,
+    "end": 2.06
+  },
+  {
+    "text": "changes",
+    "start": 2.06,
+    "end": 2.6
+  },
+  {
+    "text": "but",
+    "start": 2.6,
+    "end": 2.64
+  },
+  {
+    "text": "what's",
+    "start": 2.64,
+    "end": 2.87
+  },
+  {
+    "text": "the",
+    "start": 2.97,
+    "end": 3.1
+  },
+  {
+    "text": "difference",
+    "start": 3.1,
+    "end": 3.62
+  },
+  {
+    "text": "between",
+    "start": 3.62,
+    "end": 3.98
+  },
+  {
+    "text": "4.7",
+    "start": 3.98,
+    "end": 4.43
+  },
+  {
+    "text": "and",
+    "start": 4.43,
+    "end": 4.58
+  },
+  {
+    "text": "2?",
+    "start": 4.58,
+    "end": 4.84
+  },
+  {
+    "text": "Anthropic,",
+    "start": 4.85,
+    "end": 5.87
+  },
+  {
+    "text": "this",
+    "start": 5.89,
+    "end": 6.32
+  },
+  {
+    "text": "week",
+    "start": 6.32,
+    "end": 6.75
+  },
+  {
+    "text": "Opus",
+    "start": 6.75,
+    "end": 7.13
+  },
+  {
+    "text": "4.8",
+    "start": 7.2,
+    "end": 8.17
+  },
+  {
+    "text": "has",
+    "start": 8.17,
+    "end": 8.195
+  },
+  {
+    "text": "been",
+    "start": 8.195,
+    "end": 8.22
+  },
+  {
+    "text": "released.",
+    "start": 8.22,
+    "end": 8.24
+  },
+  {
+    "text": "Long",
+    "start": 8.25,
+    "end": 8.59
+  },
+  {
+    "text": "list,",
+    "start": 8.59,
+    "end": 9.12
+  },
+  {
+    "text": "more",
+    "start": 9.12,
+    "end": 9.41
+  },
+  {
+    "text": "sharp",
+    "start": 9.42,
+    "end": 9.77
+  },
+  {
+    "text": "comparison.",
+    "start": 9.77,
+    "end": 10.52
+  },
+  {
+    "text": "Mathematics",
+    "start": 10.54,
+    "end": 11.07
+  },
+  {
+    "text": "with",
+    "start": 11.07,
+    "end": 11.27
+  },
+  {
+    "text": "a",
+    "start": 11.27,
+    "end": 11.32
+  },
+  {
+    "text": "great",
+    "start": 11.32,
+    "end": 11.55
+  },
+  {
+    "text": "selection.",
+    "start": 11.57,
+    "end": 12.04
+  },
+  {
+    "text": "Effort",
+    "start": 12.06,
+    "end": 12.39
+  },
+  {
+    "text": "control,",
+    "start": 12.5,
+    "end": 12.98
+  },
+  {
+    "text": "dynamic",
+    "start": 12.98,
+    "end": 13.41
+  },
+  {
+    "text": "operations.",
+    "start": 13.43,
+    "end": 14.12
+  },
+  {
+    "text": "3-level",
+    "start": 14.14,
+    "end": 14.78
+  },
+  {
+    "text": "speed",
+    "start": 14.78,
+    "end": 15.14
+  },
+  {
+    "text": "mode.",
+    "start": 15.14,
+    "end": 15.52
+  },
+  {
+    "text": "The",
+    "start": 15.54,
+    "end": 15.72
+  },
+  {
+    "text": "price",
+    "start": 15.72,
+    "end": 16.05
+  },
+  {
+    "text": "is",
+    "start": 16.05,
+    "end": 16.18
+  },
+  {
+    "text": "the",
+    "start": 16.18,
+    "end": 16.37
+  },
+  {
+    "text": "same.",
+    "start": 16.37,
+    "end": 16.87
+  },
+  {
+    "text": "But",
+    "start": 16.9,
+    "end": 17.08
+  },
+  {
+    "text": "most",
+    "start": 17.08,
+    "end": 17.34
+  },
+  {
+    "text": "of",
+    "start": 17.35,
+    "end": 17.48
+  },
+  {
+    "text": "these",
+    "start": 17.48,
+    "end": 17.81
+  },
+  {
+    "text": "do",
+    "start": 17.81,
+    "end": 17.95
+  },
+  {
+    "text": "not",
+    "start": 17.95,
+    "end": 18.15
+  },
+  {
+    "text": "interest",
+    "start": 18.18,
+    "end": 18.7
+  },
+  {
+    "text": "you.",
+    "start": 18.7,
+    "end": 18.96
+  },
+  {
+    "text": "There",
+    "start": 18.97,
+    "end": 19.27
+  },
+  {
+    "text": "are",
+    "start": 19.27,
+    "end": 19.45
+  },
+  {
+    "text": "two",
+    "start": 19.45,
+    "end": 19.63
+  },
+  {
+    "text": "things",
+    "start": 19.63,
+    "end": 19.99
+  },
+  {
+    "text": "that",
+    "start": 19.99,
+    "end": 20.24
+  },
+  {
+    "text": "will",
+    "start": 20.26,
+    "end": 20.48
+  },
+  {
+    "text": "help",
+    "start": 20.48,
+    "end": 20.67
+  },
+  {
+    "text": "your",
+    "start": 20.72,
+    "end": 20.96
+  },
+  {
+    "text": "job.",
+    "start": 20.96,
+    "end": 21.2
+  },
+  {
+    "text": "First",
+    "start": 21.22,
+    "end": 21.69
+  },
+  {
+    "text": "is",
+    "start": 21.69,
+    "end": 21.88
+  },
+  {
+    "text": "effort",
+    "start": 21.88,
+    "end": 22.45
+  },
+  {
+    "text": "control.",
+    "start": 22.5,
+    "end": 23.16
+  },
+  {
+    "text": "You",
+    "start": 23.18,
+    "end": 23.35
+  },
+  {
+    "text": "are",
+    "start": 23.35,
+    "end": 23.51
+  },
+  {
+    "text": "saying",
+    "start": 23.62,
+    "end": 23.92
+  },
+  {
+    "text": "that",
+    "start": 23.92,
+    "end": 24.17
+  },
+  {
+    "text": "you",
+    "start": 24.17,
+    "end": 24.36
+  },
+  {
+    "text": "will",
+    "start": 24.36,
+    "end": 24.61
+  },
+  {
+    "text": "spend",
+    "start": 24.61,
+    "end": 24.87
+  },
+  {
+    "text": "as",
+    "start": 24.92,
+    "end": 25.05
+  },
+  {
+    "text": "much",
+    "start": 25.05,
+    "end": 25.28
+  },
+  {
+    "text": "as",
+    "start": 25.3,
+    "end": 25.42
+  },
+  {
+    "text": "your",
+    "start": 25.42,
+    "end": 25.67
+  },
+  {
+    "text": "model.",
+    "start": 25.67,
+    "end": 26.24
+  },
+  {
+    "text": "A",
+    "start": 26.24,
+    "end": 26.29
+  },
+  {
+    "text": "quick",
+    "start": 26.41,
+    "end": 26.9
+  },
+  {
+    "text": "answer",
+    "start": 26.9,
+    "end": 27.55
+  },
+  {
+    "text": "to",
+    "start": 27.63,
+    "end": 27.78
+  },
+  {
+    "text": "a",
+    "start": 27.78,
+    "end": 27.89
+  },
+  {
+    "text": "simple",
+    "start": 27.89,
+    "end": 28.5
+  },
+  {
+    "text": "apostate,",
+    "start": 28.6,
+    "end": 29.67
+  },
+  {
+    "text": "a",
+    "start": 29.67,
+    "end": 29.673
+  },
+  {
+    "text": "quick",
+    "start": 29.673,
+    "end": 29.677
+  },
+  {
+    "text": "answer.",
+    "start": 29.677,
+    "end": 29.68
+  },
+  {
+    "text": "A",
+    "start": 29.68,
+    "end": 29.73
+  },
+  {
+    "text": "quick",
+    "start": 29.85,
+    "end": 30.31
+  },
+  {
+    "text": "analysis",
+    "start": 30.31,
+    "end": 31.15
+  },
+  {
+    "text": "of",
+    "start": 31.15,
+    "end": 31.36
+  },
+  {
+    "text": "a",
+    "start": 31.36,
+    "end": 31.46
+  },
+  {
+    "text": "strategic",
+    "start": 31.46,
+    "end": 32.4
+  },
+  {
+    "text": "report.",
+    "start": 32.41,
+    "end": 33.39
+  },
+  {
+    "text": "The",
+    "start": 33.41,
+    "end": 33.44
+  },
+  {
+    "text": "speed",
+    "start": 33.57,
+    "end": 33.86
+  },
+  {
+    "text": "mode",
+    "start": 33.86,
+    "end": 34.09
+  },
+  {
+    "text": "works",
+    "start": 34.09,
+    "end": 34.38
+  },
+  {
+    "text": "2.5",
+    "start": 34.38,
+    "end": 34.89
+  },
+  {
+    "text": "times",
+    "start": 34.89,
+    "end": 35.18
+  },
+  {
+    "text": "faster",
+    "start": 35.18,
+    "end": 35.52
+  },
+  {
+    "text": "and",
+    "start": 35.55,
+    "end": 35.58
+  },
+  {
+    "text": "3",
+    "start": 35.61,
+    "end": 35.78
+  },
+  {
+    "text": "times",
+    "start": 35.78,
+    "end": 36.08
+  },
+  {
+    "text": "cheaper",
+    "start": 36.08,
+    "end": 36.49
+  },
+  {
+    "text": "than",
+    "start": 36.49,
+    "end": 36.72
+  },
+  {
+    "text": "the",
+    "start": 36.72,
+    "end": 36.91
+  },
+  {
+    "text": "previous",
+    "start": 36.91,
+    "end": 37.38
+  },
+  {
+    "text": "models.",
+    "start": 37.38,
+    "end": 37.76
+  },
+  {
+    "text": "So",
+    "start": 37.77,
+    "end": 37.8
+  },
+  {
+    "text": "both",
+    "start": 37.93,
+    "end": 38.25
+  },
+  {
+    "text": "time",
+    "start": 38.25,
+    "end": 38.58
+  },
+  {
+    "text": "and",
+    "start": 38.58,
+    "end": 38.82
+  },
+  {
+    "text": "budget",
+    "start": 38.82,
+    "end": 39.31
+  },
+  {
+    "text": "are",
+    "start": 39.31,
+    "end": 39.55
+  },
+  {
+    "text": "the",
+    "start": 39.55,
+    "end": 39.79
+  },
+  {
+    "text": "same.",
+    "start": 39.79,
+    "end": 40.16
+  },
+  {
+    "text": "Second",
+    "start": 40.18,
+    "end": 40.65
+  },
+  {
+    "text": "and",
+    "start": 40.65,
+    "end": 40.89
+  },
+  {
+    "text": "I",
+    "start": 40.89,
+    "end": 40.97
+  },
+  {
+    "text": "think",
+    "start": 40.97,
+    "end": 41.38
+  },
+  {
+    "text": "more",
+    "start": 41.38,
+    "end": 41.71
+  },
+  {
+    "text": "important.",
+    "start": 41.71,
+    "end": 42.48
+  },
+  {
+    "text": "This",
+    "start": 42.5,
+    "end": 42.71
+  },
+  {
+    "text": "kind",
+    "start": 42.71,
+    "end": 42.87
+  },
+  {
+    "text": "of",
+    "start": 42.94,
+    "end": 43.05
+  },
+  {
+    "text": "job",
+    "start": 43.05,
+    "end": 43.22
+  },
+  {
+    "text": "is",
+    "start": 43.22,
+    "end": 43.33
+  },
+  {
+    "text": "more",
+    "start": 43.33,
+    "end": 43.56
+  },
+  {
+    "text": "accurate.",
+    "start": 43.56,
+    "end": 44.19
+  },
+  {
+    "text": "When",
+    "start": 44.25,
+    "end": 44.58
+  },
+  {
+    "text": "you",
+    "start": 44.58,
+    "end": 44.84
+  },
+  {
+    "text": "are",
+    "start": 44.84,
+    "end": 45.09
+  },
+  {
+    "text": "not",
+    "start": 45.09,
+    "end": 45.36
+  },
+  {
+    "text": "sure,",
+    "start": 45.37,
+    "end": 45.82
+  },
+  {
+    "text": "it",
+    "start": 45.82,
+    "end": 45.92
+  },
+  {
+    "text": "is",
+    "start": 45.92,
+    "end": 46.02
+  },
+  {
+    "text": "not",
+    "start": 46.02,
+    "end": 46.17
+  },
+  {
+    "text": "possible",
+    "start": 46.17,
+    "end": 46.51
+  },
+  {
+    "text": "to",
+    "start": 46.6,
+    "end": 46.67
+  },
+  {
+    "text": "find",
+    "start": 46.67,
+    "end": 46.87
+  },
+  {
+    "text": "the",
+    "start": 46.87,
+    "end": 47.02
+  },
+  {
+    "text": "claim",
+    "start": 47.02,
+    "end": 47.27
+  },
+  {
+    "text": "that",
+    "start": 47.27,
+    "end": 47.47
+  },
+  {
+    "text": "you",
+    "start": 47.47,
+    "end": 47.61
+  },
+  {
+    "text": "did",
+    "start": 47.62,
+    "end": 47.77
+  },
+  {
+    "text": "not",
+    "start": 47.77,
+    "end": 47.91
+  },
+  {
+    "text": "support.",
+    "start": 47.99,
+    "end": 48.44
+  },
+  {
+    "text": "The",
+    "start": 48.45,
+    "end": 48.56
+  },
+  {
+    "text": "mistakes",
+    "start": 48.61,
+    "end": 48.84
+  },
+  {
+    "text": "written",
+    "start": 48.9,
+    "end": 49.16
+  },
+  {
+    "text": "in",
+    "start": 49.16,
+    "end": 49.24
+  },
+  {
+    "text": "the",
+    "start": 49.24,
+    "end": 49.36
+  },
+  {
+    "text": "code",
+    "start": 49.36,
+    "end": 49.52
+  },
+  {
+    "text": "according",
+    "start": 49.52,
+    "end": 49.88
+  },
+  {
+    "text": "to",
+    "start": 49.88,
+    "end": 49.96
+  },
+  {
+    "text": "the",
+    "start": 49.96,
+    "end": 50.08
+  },
+  {
+    "text": "anthropologist's",
+    "start": 50.08,
+    "end": 51.07
+  },
+  {
+    "text": "view",
+    "start": 51.07,
+    "end": 51.84
+  },
+  {
+    "text": "have",
+    "start": 51.9,
+    "end": 52.09
+  },
+  {
+    "text": "decreased",
+    "start": 52.09,
+    "end": 52.56
+  },
+  {
+    "text": "by",
+    "start": 52.56,
+    "end": 52.66
+  },
+  {
+    "text": "4",
+    "start": 52.66,
+    "end": 52.82
+  },
+  {
+    "text": "times",
+    "start": 52.82,
+    "end": 53.08
+  },
+  {
+    "text": "compared",
+    "start": 53.08,
+    "end": 53.5
+  },
+  {
+    "text": "to",
+    "start": 53.5,
+    "end": 53.59
+  },
+  {
+    "text": "4.7.",
+    "start": 53.65,
+    "end": 54.12
+  },
+  {
+    "text": "So",
+    "start": 54.14,
+    "end": 54.3
+  },
+  {
+    "text": "it",
+    "start": 54.3,
+    "end": 54.48
+  },
+  {
+    "text": "is",
+    "start": 54.59,
+    "end": 54.66
+  },
+  {
+    "text": "easy",
+    "start": 54.66,
+    "end": 55.03
+  },
+  {
+    "text": "to",
+    "start": 55.03,
+    "end": 55.21
+  },
+  {
+    "text": "trust.",
+    "start": 55.21,
+    "end": 56
+  },
+  {
+    "text": "The",
+    "start": 56.01,
+    "end": 56.04
+  },
+  {
+    "text": "real",
+    "start": 56.17,
+    "end": 56.36
+  },
+  {
+    "text": "issue",
+    "start": 56.46,
+    "end": 56.64
+  },
+  {
+    "text": "here",
+    "start": 56.64,
+    "end": 56.85
+  },
+  {
+    "text": "is",
+    "start": 56.85,
+    "end": 56.95
+  },
+  {
+    "text": "not",
+    "start": 56.95,
+    "end": 57.11
+  },
+  {
+    "text": "the",
+    "start": 57.11,
+    "end": 57.27
+  },
+  {
+    "text": "new",
+    "start": 57.3,
+    "end": 57.43
+  },
+  {
+    "text": "model.",
+    "start": 57.43,
+    "end": 57.92
+  },
+  {
+    "text": "The",
+    "start": 57.94,
+    "end": 58.17
+  },
+  {
+    "text": "problem",
+    "start": 58.17,
+    "end": 58.75
+  },
+  {
+    "text": "is",
+    "start": 58.75,
+    "end": 58.92
+  },
+  {
+    "text": "that",
+    "start": 58.92,
+    "end": 58.96
+  },
+  {
+    "text": "the",
+    "start": 58.96,
+    "end": 59.12
+  },
+  {
+    "text": "vehicle",
+    "start": 59.12,
+    "end": 59.49
+  },
+  {
+    "text": "now",
+    "start": 59.49,
+    "end": 59.63
+  },
+  {
+    "text": "provides",
+    "start": 59.65,
+    "end": 60.04
+  },
+  {
+    "text": "you",
+    "start": 60.13,
+    "end": 60.22
+  },
+  {
+    "text": "with",
+    "start": 60.28,
+    "end": 60.44
+  },
+  {
+    "text": "a",
+    "start": 60.44,
+    "end": 60.49
+  },
+  {
+    "text": "fit",
+    "start": 60.49,
+    "end": 60.66
+  },
+  {
+    "text": "and",
+    "start": 60.68,
+    "end": 60.79
+  },
+  {
+    "text": "it",
+    "start": 60.89,
+    "end": 60.98
+  },
+  {
+    "text": "is",
+    "start": 60.98,
+    "end": 61.04
+  },
+  {
+    "text": "sharper",
+    "start": 61.11,
+    "end": 61.53
+  },
+  {
+    "text": "than",
+    "start": 61.53,
+    "end": 61.74
+  },
+  {
+    "text": "you.",
+    "start": 61.84,
+    "end": 62.16
+  },
+  {
+    "text": "You",
+    "start": 62.18,
+    "end": 62.37
+  },
+  {
+    "text": "go",
+    "start": 62.37,
+    "end": 62.51
+  },
+  {
+    "text": "beyond",
+    "start": 62.51,
+    "end": 62.94
+  },
+  {
+    "text": "using",
+    "start": 62.94,
+    "end": 63.29
+  },
+  {
+    "text": "artificial",
+    "start": 63.3,
+    "end": 64.02
+  },
+  {
+    "text": "intelligence.",
+    "start": 64.02,
+    "end": 65.16
+  },
+  {
+    "text": "I",
+    "start": 65.16,
+    "end": 65.2
+  },
+  {
+    "text": "am",
+    "start": 65.2,
+    "end": 65.28
+  },
+  {
+    "text": "telling",
+    "start": 65.33,
+    "end": 65.56
+  },
+  {
+    "text": "you",
+    "start": 65.62,
+    "end": 65.75
+  },
+  {
+    "text": "about",
+    "start": 65.75,
+    "end": 65.98
+  },
+  {
+    "text": "the",
+    "start": 65.98,
+    "end": 66.12
+  },
+  {
+    "text": "part",
+    "start": 66.12,
+    "end": 66.3
+  },
+  {
+    "text": "that",
+    "start": 66.3,
+    "end": 66.48
+  },
+  {
+    "text": "hurts",
+    "start": 66.55,
+    "end": 66.71
+  },
+  {
+    "text": "the",
+    "start": 66.71,
+    "end": 66.85
+  },
+  {
+    "text": "job,",
+    "start": 66.85,
+    "end": 67.17
+  },
+  {
+    "text": "not",
+    "start": 67.17,
+    "end": 67.29
+  },
+  {
+    "text": "the",
+    "start": 67.37,
+    "end": 67.57
+  },
+  {
+    "text": "pride",
+    "start": 67.57,
+    "end": 67.9
+  },
+  {
+    "text": "of",
+    "start": 67.9,
+    "end": 68.03
+  },
+  {
+    "text": "daily",
+    "start": 68.03,
+    "end": 68.38
+  },
+  {
+    "text": "life.",
+    "start": 68.38,
+    "end": 68.92
+  }
+]
