@@ -1,0 +1,15 @@
+:root {
+  /* Clean dark default — set during /setup, evolves via /feedback */
+  --brand-bg: #0a0a0f;
+  --brand-surface: #1a1a23;
+  --brand-surface-2: #24242f;
+  --brand-border: #32323f;
+  --brand-accent: #3b82f6;
+  --brand-accent-glow: rgba(59, 130, 246, 0.45);
+  --brand-warn: #f59e0b;
+  --brand-text: #ffffff;
+  --brand-text-dim: #9ca3af;
+
+  --font-mono: ui-monospace, Menlo, monospace;
+  --font-display: system-ui, sans-serif;
+}
